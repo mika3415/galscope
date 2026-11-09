@@ -1,0 +1,265 @@
+{
+  "version": "1.1",
+  "dimensions": {
+    "plot": "叙事偏好",
+    "character": "角色偏好",
+    "emotion": "情感偏好",
+    "atmosphere": "世界与氛围偏好",
+    "pace": "叙事节奏偏好",
+    "experience": "交互体验偏好"
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "dimension": "plot",
+      "type": "single",
+      "question": "你更喜欢一部作品怎样讲述故事？",
+      "options": [
+        {"id": "A", "text": "层层铺垫，埋下大量伏笔，最后揭开真相。", "scores": {"plot": 100}},
+        {"id": "B", "text": "有适当的悬念和反转，但整体容易理解。", "scores": {"plot": 65}},
+        {"id": "C", "text": "故事直接明了，更重视人物和情感。", "scores": {"plot": 25}},
+        {"id": "D", "text": "没有固定偏好，只要故事足够精彩。", "scores": {}}
+      ]
+    },
+    {
+      "id": "Q02",
+      "dimension": "plot",
+      "type": "single",
+      "question": "当一部作品故意隐藏部分信息，让你无法立即理解故事时，你会？",
+      "options": [
+        {"id": "A", "text": "很享受这种感觉，喜欢自己推理。", "scores": {"plot": 100}},
+        {"id": "B", "text": "可以接受，但希望后续逐步解释。", "scores": {"plot": 70}},
+        {"id": "C", "text": "偶尔可以，过多就会感到疲惫。", "scores": {"plot": 35}},
+        {"id": "D", "text": "不太喜欢，希望故事交代清楚。", "scores": {"plot": 0}}
+      ]
+    },
+    {
+      "id": "Q03",
+      "dimension": "plot",
+      "type": "single",
+      "question": "你对开放式结局的态度是？",
+      "options": [
+        {"id": "A", "text": "很喜欢，留白能让我反复回味。", "scores": {"plot": 100}},
+        {"id": "B", "text": "可以接受，只要主要故事已经完整。", "scores": {"plot": 65}},
+        {"id": "C", "text": "更喜欢明确交代人物和故事的最终走向。", "scores": {"plot": 20}},
+        {"id": "D", "text": "结局是否开放并不重要。", "scores": {}}
+      ]
+    },
+    {
+      "id": "Q04",
+      "dimension": "character",
+      "type": "single",
+      "question": "你最容易被哪一种角色吸引？",
+      "options": [
+        {"id": "A", "text": "有复杂内心、矛盾和成长经历的人物。", "scores": {"character": 100}},
+        {"id": "B", "text": "个性鲜明、有独特魅力的人物。", "scores": {"character": 70}},
+        {"id": "C", "text": "亲切自然、能带来轻松互动的人物。", "scores": {"character": 30}},
+        {"id": "D", "text": "主要看角色是否对我有吸引力。", "scores": {}}
+      ]
+    },
+    {
+      "id": "Q05",
+      "dimension": "character",
+      "type": "single",
+      "question": "如果一个角色有明显缺点，甚至做过错误的事情，你会？",
+      "options": [
+        {"id": "A", "text": "只要塑造合理，我反而更感兴趣。", "scores": {"character": 100}},
+        {"id": "B", "text": "可以接受，希望作品解释她的行为。", "scores": {"character": 70}},
+        {"id": "C", "text": "不太喜欢，希望主要角色整体比较讨喜。", "scores": {"character": 20}},
+        {"id": "D", "text": "这并不影响我判断角色是否有魅力。", "scores": {}}
+      ]
+    },
+    {
+      "id": "Q06",
+      "dimension": "character",
+      "type": "single",
+      "question": "你更希望作品花多少篇幅描写人物关系？",
+      "options": [
+        {"id": "A", "text": "大量篇幅，细致呈现关系变化和心理活动。", "scores": {"character": 100}},
+        {"id": "B", "text": "适当描写，人物关系能够推动故事发展。", "scores": {"character": 70}},
+        {"id": "C", "text": "不需要太多，故事主线更重要。", "scores": {"character": 25}},
+        {"id": "D", "text": "更喜欢轻松自然的日常互动。", "scores": {"character": 45}}
+      ]
+    },
+    {
+      "id": "Q07",
+      "dimension": "emotion",
+      "type": "single",
+      "question": "你希望一部作品给你留下什么样的感受？",
+      "options": [
+        {"id": "A", "text": "强烈的情绪冲击，结束后仍久久不能平静。", "scores": {"emotion": 100}},
+        {"id": "B", "text": "温暖、治愈和感动。", "scores": {"emotion": 65}},
+        {"id": "C", "text": "轻松快乐，玩完之后心情愉悦。", "scores": {"emotion": 25}},
+        {"id": "D", "text": "各种情绪都有，最好不要只有一种体验。", "scores": {}}
+      ]
+    },
+    {
+      "id": "Q08",
+      "dimension": "emotion",
+      "type": "single",
+      "question": "你对悲剧结局的接受程度如何？",
+      "options": [
+        {"id": "A", "text": "非常接受，只要故事足够出色。", "scores": {"emotion": 100}},
+        {"id": "B", "text": "可以接受，但希望悲剧有充分铺垫和意义。", "scores": {"emotion": 75}},
+        {"id": "C", "text": "不太喜欢，还是更偏爱圆满结局。", "scores": {"emotion": 20}},
+        {"id": "D", "text": "结局类型不重要，关键在于过程。", "scores": {}}
+      ]
+    },
+    {
+      "id": "Q09",
+      "dimension": "emotion",
+      "type": "single",
+      "question": "如果一部作品让你感到非常压抑或难过，你会？",
+      "options": [
+        {"id": "A", "text": "认为这是一次深刻而难忘的体验。", "scores": {"emotion": 100}},
+        {"id": "B", "text": "虽然难过，但仍然认可作品。", "scores": {"emotion": 75}},
+        {"id": "C", "text": "希望以后少接触这类作品。", "scores": {"emotion": 15}},
+        {"id": "D", "text": "主要看它是否值得投入这些情绪。", "scores": {}}
+      ]
+    },
+    {
+      "id": "Q10",
+      "dimension": "atmosphere",
+      "type": "single",
+      "question": "以下哪种故事氛围最容易吸引你？",
+      "options": [
+        {"id": "A", "text": "阴郁、神秘，充满未知和不安。", "scores": {"atmosphere": 100}},
+        {"id": "B", "text": "温馨、浪漫，带有生活气息。", "scores": {"atmosphere": 45}},
+        {"id": "C", "text": "轻松、欢乐，充满日常趣味。", "scores": {"atmosphere": 20}},
+        {"id": "D", "text": "宏大、奇幻，充满冒险感。", "scores": {"atmosphere": 75}}
+      ]
+    },
+    {
+      "id": "Q11",
+      "dimension": "atmosphere",
+      "type": "single",
+      "question": "你更希望故事发生在什么样的世界？",
+      "options": [
+        {"id": "A", "text": "贴近现实的社会与生活环境。", "scores": {"atmosphere": 20}},
+        {"id": "B", "text": "有特殊规则和设定的架空世界。", "scores": {"atmosphere": 100}},
+        {"id": "C", "text": "现实与幻想交织的世界。", "scores": {"atmosphere": 80}},
+        {"id": "D", "text": "都可以，世界观不是我的主要关注点。", "scores": {}}
+      ]
+    },
+    {
+      "id": "Q12",
+      "dimension": "atmosphere",
+      "type": "single",
+      "question": "对于恐怖、惊悚或令人不安的内容，你的态度是？",
+      "options": [
+        {"id": "A", "text": "很感兴趣，喜欢这种氛围。", "scores": {"atmosphere": 100}},
+        {"id": "B", "text": "可以接受，但不希望过度依赖这些元素。", "scores": {"atmosphere": 65}},
+        {"id": "C", "text": "不太喜欢，希望作品整体舒适一些。", "scores": {"atmosphere": 15}},
+        {"id": "D", "text": "视具体内容而定。", "scores": {}}
+      ]
+    },
+    {
+      "id": "Q13",
+      "dimension": "pace",
+      "type": "single",
+      "question": "你喜欢怎样的故事推进速度？",
+      "options": [
+        {"id": "A", "text": "慢热，愿意花很多时间体验铺垫和细节。", "scores": {"pace": 100}},
+        {"id": "B", "text": "循序渐进，最好有张有弛。", "scores": {"pace": 70}},
+        {"id": "C", "text": "节奏紧凑，希望故事尽快进入重点。", "scores": {"pace": 20}},
+        {"id": "D", "text": "没有固定偏好，取决于作品质量。", "scores": {}}
+      ]
+    },
+    {
+      "id": "Q14",
+      "dimension": "pace",
+      "type": "single",
+      "question": "你更喜欢怎样的故事结构？",
+      "options": [
+        {"id": "A", "text": "多视角、多时间线，逐渐拼出完整故事。", "scores": {"pace": 100}},
+        {"id": "B", "text": "主线清晰，随着剧情推进逐步揭开秘密。", "scores": {"pace": 70}},
+        {"id": "C", "text": "以角色日常和互动为主，没有强烈主线也可以。", "scores": {"pace": 40}},
+        {"id": "D", "text": "简单直接的线性叙事。", "scores": {"pace": 20}}
+      ]
+    },
+    {
+      "id": "Q15",
+      "dimension": "pace",
+      "type": "single",
+      "question": "面对一部文字量很大的作品，你会？",
+      "options": [
+        {"id": "A", "text": "很享受，愿意投入大量时间阅读。", "scores": {"pace": 100}},
+        {"id": "B", "text": "可以接受，但希望文字内容足够精彩。", "scores": {"pace": 75}},
+        {"id": "C", "text": "希望适当加入选择、探索或其他变化。", "scores": {"pace": 45}},
+        {"id": "D", "text": "更喜欢短小精悍的作品。", "scores": {"pace": 15}}
+      ]
+    },
+    {
+      "id": "Q16",
+      "dimension": "experience",
+      "type": "single",
+      "question": "你玩 Galgame 最主要是为了什么？",
+      "options": [
+        {"id": "A", "text": "体验一个精彩完整的故事。", "scores": {"experience": 30}},
+        {"id": "B", "text": "与喜欢的角色建立情感联系。", "scores": {"experience": 60}},
+        {"id": "C", "text": "通过选择探索不同路线和结局。", "scores": {"experience": 100}},
+        {"id": "D", "text": "享受探索、解谜和发现秘密的过程。", "scores": {"experience": 85}}
+      ]
+    },
+    {
+      "id": "Q17",
+      "dimension": "experience",
+      "type": "single",
+      "question": "你对多女主、多路线结构的看法是？",
+      "options": [
+        {"id": "A", "text": "非常喜欢，想探索不同角色和可能性。", "scores": {"experience": 100}},
+        {"id": "B", "text": "喜欢，但希望每条路线都有足够质量。", "scores": {"experience": 75}},
+        {"id": "C", "text": "更喜欢集中描写一个角色的完整故事。", "scores": {"experience": 15}},
+        {"id": "D", "text": "无所谓，主要看故事本身。", "scores": {}}
+      ]
+    },
+    {
+      "id": "Q18",
+      "dimension": "experience",
+      "type": "single",
+      "question": "如果一部作品需要你反复尝试不同选择，甚至重新游玩才能了解完整故事，你会？",
+      "options": [
+        {"id": "A", "text": "很喜欢，这种探索本身就是乐趣。", "scores": {"experience": 100}},
+        {"id": "B", "text": "可以接受，但不希望重复内容太多。", "scores": {"experience": 65}},
+        {"id": "C", "text": "不太喜欢，希望一次游玩就能了解主要内容。", "scores": {"experience": 15}},
+        {"id": "D", "text": "如果剧情足够吸引我，我愿意尝试。", "scores": {"experience": 75}}
+      ]
+    },
+    {
+      "id": "Q19",
+      "dimension": "genre",
+      "type": "multiple",
+      "question": "以下哪些题材会吸引你？",
+      "max_choices": 5,
+      "options": [
+        {"id": "A", "text": "校园与青春", "tag": "校园"},
+        {"id": "B", "text": "悬疑与推理", "tag": "悬疑"},
+        {"id": "C", "text": "奇幻与架空世界", "tag": "奇幻"},
+        {"id": "D", "text": "科幻与未来世界", "tag": "科幻"},
+        {"id": "E", "text": "历史与时代背景", "tag": "历史"},
+        {"id": "F", "text": "恋爱与日常", "tag": "恋爱"},
+        {"id": "G", "text": "心理与社会议题", "tag": "心理"},
+        {"id": "H", "text": "恐怖与惊悚", "tag": "恐怖"},
+        {"id": "I", "text": "现实主义与社会生活", "tag": "现实"},
+        {"id": "J", "text": "喜剧与轻松日常", "tag": "喜剧"},
+        {"id": "K", "text": "超现实与特殊设定", "tag": "超现实"}
+      ]
+    },
+    {
+      "id": "Q20",
+      "dimension": "avoid",
+      "type": "multiple",
+      "question": "哪些内容可能让你感到不适，或希望提前获得提醒？",
+      "max_choices": 6,
+      "options": [
+        {"id": "A", "text": "过于沉重的心理描写", "tag": "心理压抑"},
+        {"id": "B", "text": "角色死亡或悲剧结局", "tag": "悲剧"},
+        {"id": "C", "text": "恐怖、惊悚和血腥内容", "tag": "恐怖"},
+        {"id": "D", "text": "复杂或令人不适的人际关系", "tag": "复杂关系"},
+        {"id": "E", "text": "过于现实、压抑的社会议题", "tag": "社会压抑"},
+        {"id": "F", "text": "其他需要提前提醒的内容", "tag": "其他"},
+        {"id": "G", "text": "没有特别需要避开的内容", "tag": "无特别限制"}
+      ]
+    }
+  ]
+}
